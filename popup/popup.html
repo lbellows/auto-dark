@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Auto Dark</h1>
+  <label class="row"><input type="checkbox" id="enabled"> Enabled everywhere</label>
+  <section id="site">
+    <div id="host" class="host"></div>
+    <div id="status" class="status"></div>
+    <button id="toggleSite"></button>
+  </section>
+  <details id="ignoredBox">
+    <summary>Ignored sites (<span id="count">0</span>)</summary>
+    <ul id="ignored"></ul>
+  </details>
+  <script src="popup.js"></script>
+</body>
+</html>

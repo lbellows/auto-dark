@@ -1,0 +1,5 @@
+{
+  "version": { "license": "MIT" },
+  "categories": ["appearance"],
+  "summary": { "en-US": "Turns light websites dark and leaves already-dark sites alone. Turn it off per site from the toolbar." }
+}
